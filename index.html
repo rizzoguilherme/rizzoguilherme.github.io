@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guilherme Rizzo · Software Engineer</title>
+<meta name="description" content="Guilherme Rizzo: software engineer automating public-sector work with Python, Java and applied AI, with a human check on every result.">
+<style>
+:root{--bg:#0a0c0b;--ink:#e9eee9;--mut:#7f8c84;--line:#222b26;--g:#3ddc84;--g2:#16a34a;--mono:"JetBrains Mono",Consolas,"Courier New",monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:hidden}
+#matrix{position:fixed;inset:0;z-index:0;opacity:.14;pointer-events:none}
+.wrap{position:relative;z-index:1;padding:0 40px;max-width:1440px;margin:0 auto}
+a{color:inherit}
+.label{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.num{font-family:var(--mono);font-size:13px;color:var(--g)}
+/* topo */
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:16px 40px;border-bottom:1px solid var(--line);background:rgba(10,12,11,.82);backdrop-filter:blur(10px)}
+.brand{display:flex;gap:12px;align-items:center;text-decoration:none}.brand b{font-family:var(--mono);color:var(--g);font-size:20px}
+.brand span{font-size:13px;letter-spacing:.18em;font-weight:600}
+.top nav a,.top .right a{font-size:13px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;margin:0 14px;color:var(--ink)}
+.top nav a:hover,.top .right a:hover{color:var(--g)}
+.right{display:flex;align-items:center}.right small{font-family:var(--mono);font-size:11px;color:var(--mut)}
+/* hero */
+.hero{min-height:calc(100vh - 60px);display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:end;padding:70px 0 40px}
+.hero .label:before{content:"";display:inline-block;width:40px;height:1px;background:var(--mut);vertical-align:middle;margin-right:12px}
+h1{font-family:var(--mono);font-weight:800;font-size:clamp(56px,10.5vw,168px);line-height:.92;letter-spacing:-.04em;margin:28px 0 30px}
+h1 .r{color:var(--g);text-shadow:0 0 28px rgba(61,220,132,.35)}
+h1 .cur{display:inline-block;width:.45em;height:.8em;background:var(--g);margin-left:.08em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.intro{font-family:var(--mono);font-size:14px;color:var(--mut);max-width:470px;line-height:1.7}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:46px}
+.pillars div{padding:26px 22px 26px 0;border-right:1px solid var(--line)}.pillars div+div{padding-left:22px}.pillars div:last-child{border:0}
+.pillars h3{font-size:24px;margin:14px 0 8px}.pillars p{color:var(--mut);margin:0;font-size:15px}
+.btns{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.btn{padding:12px 24px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font-weight:600;font-size:15px;transition:.2s}
+.btn.p{background:var(--ink);color:var(--bg)}.btn:hover{background:var(--g);border-color:var(--g);color:var(--bg)}
+.term{border:1px solid var(--line);border-radius:14px;background:#0d110f;overflow:hidden;font-family:var(--mono);font-size:13px}
+.term .bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid var(--line)}.term .bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.term .bar i:nth-child(2){background:#febc2e}.term .bar i:nth-child(3){background:#28c840}
+.term pre{margin:0;padding:18px;color:var(--g);line-height:1.5;min-height:330px;white-space:pre-wrap}
+.term .cap{padding:10px 18px;border-top:1px solid var(--line);color:var(--mut);font-size:11px}
+/* faixa da stack */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:18px 0;position:relative;z-index:1;background:var(--bg)}
+.marquee div{display:inline-block;animation:mq 38s linear infinite;font-size:clamp(20px,2.4vw,32px);font-weight:600}
+.marquee span{margin:0 22px}.marquee em{color:var(--g);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* seções */
+section{padding:120px 0;border-bottom:1px solid var(--line)}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:60px}
+h2{font-size:clamp(44px,6.5vw,104px);line-height:.95;letter-spacing:-.035em;margin:14px 0 0;text-transform:uppercase;font-weight:800}
+h2 .r{color:var(--g)}
+.head p{color:var(--mut);font-family:var(--mono);font-size:14px;max-width:420px;justify-self:end}
+/* trajetória */
+.tl{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.tl div{padding:28px 22px 30px 0;border-right:1px solid var(--line)}.tl div+div{padding-left:22px}.tl div:last-child{border:0}
+.tl b{font-family:var(--mono);font-size:44px;color:var(--g);display:block;line-height:1}
+.tl h3{margin:16px 0 8px;font-size:20px}.tl p{margin:0;color:var(--mut);font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:70px;border-top:1px solid var(--line)}
+.stats div{padding:28px 0}.stats b{font-size:clamp(40px,5vw,72px);font-weight:800;letter-spacing:-.03em;display:block;line-height:1}
+.stats span{font-family:var(--mono);font-size:12px;color:var(--mut);letter-spacing:.12em;text-transform:uppercase}
+/* projetos */
+.proj{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:30px;padding:44px 0;border-top:1px solid var(--line);transition:background .3s}
+.proj:hover{background:linear-gradient(90deg,rgba(61,220,132,.05),transparent)}
+.proj h3{font-size:clamp(30px,3.6vw,52px);text-transform:uppercase;letter-spacing:-.03em;margin:0;line-height:1}
+.proj .meta{font-family:var(--mono);font-size:12px;color:var(--mut);margin-top:12px}
+.proj p{margin:0 0 18px;color:#bfc9c2}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-family:var(--mono);font-size:11px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--mut)}
+.links{margin-top:18px}.links a{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;margin-right:22px;border-bottom:1px solid var(--g);padding-bottom:3px}
+.links a:hover{color:var(--g)}
+/* stack */
+.stack{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stack div{padding:26px 22px 26px 0}.stack div+div{padding-left:22px;border-left:1px solid var(--line)}
+.stack ul{list-style:none;padding:0;margin:14px 0 0}.stack li{padding:7px 0;border-bottom:1px dashed var(--line)}
+/* experiência */
+.job{display:grid;grid-template-columns:260px 1fr;gap:30px;padding:40px 0;border-top:1px solid var(--line)}
+.job .when{font-family:var(--mono);font-size:13px;color:var(--mut)}.job h3{font-size:28px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.02em}
+.job .org{font-family:var(--mono);font-size:12px;color:var(--g);letter-spacing:.14em;text-transform:uppercase}
+.job ul{margin:16px 0 0;padding-left:18px;color:#bfc9c2}.job li{margin:6px 0}
+/* contato */
+.contact h2{font-size:clamp(48px,8vw,130px)}
+.rows{margin-top:50px;border-top:1px solid var(--line)}
+.rows a{display:grid;grid-template-columns:200px 1fr auto;padding:24px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:clamp(20px,2.4vw,32px);font-weight:600;transition:.2s}
+.rows a span:first-child{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);align-self:center}
+.rows a:hover{color:var(--g);padding-left:12px}
+footer{display:flex;justify-content:space-between;padding:30px 40px;font-family:var(--mono);font-size:12px;color:var(--mut);position:relative;z-index:1;flex-wrap:wrap;gap:10px}
+footer a{color:var(--ink)}
+/* cascata */
+.fall{opacity:0;transform:translateY(-60px);filter:blur(6px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1),filter .8s}
+.fall.in{opacity:1;transform:none;filter:none}
+@media (prefers-reduced-motion:reduce){.fall{opacity:1;transform:none;filter:none;transition:none}#matrix{display:none}.marquee div{animation:none}}
+@media(max-width:980px){.wrap{padding:0 20px}.top{padding:14px 20px}.top nav{display:none}.hero,.head{grid-template-columns:1fr}.head p{justify-self:start}
+.pillars,.tl,.stats,.stack{grid-template-columns:1fr 1fr}.proj{grid-template-columns:1fr;gap:14px}.job{grid-template-columns:1fr;gap:10px}.rows a{grid-template-columns:1fr;gap:4px}
+.pillars div,.tl div,.stack div{border:0!important;padding-left:0!important}}
+</style>
+</head>
+<body>
+<canvas id="matrix"></canvas>
+
+<header class="top">
+  <a class="brand" href="#"><b>gr_</b><span>GUILHERME RIZZO</span></a>
+  <nav><a href="#path">Path</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <div class="right"><a href="https://www.linkedin.com/in/rizzoguilherme/?locale=en-US" target="_blank" rel="noopener">LinkedIn ↗</a><a href="Guilherme_Rizzo_Resume.pdf" target="_blank">CV ↗</a><small>Rio · BR</small></div>
+</header>
+
+<div class="wrap">
+<section class="hero" style="border:0">
+  <div>
+    <div class="label fall">Software engineer · Applied AI</div>
+    <h1 class="fall"><span id="n1">GUILHERME</span><br><span class="r" id="n2">RIZZO</span><span class="cur"></span></h1>
+    <p class="intro fall">Python, Java and applied AI. I automate public-sector paperwork, from procurement data to federal payments, and a person always checks the result.</p>
+    <div class="pillars">
+      <div class="fall"><span class="num">(01)</span><h3>Automation</h3><p>Tools that turn 5-minute government tasks into 30 seconds, in Java and Python.</p></div>
+      <div class="fall"><span class="num">(02)</span><h3>Applied AI</h3><p>Local LLMs, tool calling and my own benchmarks to pick models by reliability.</p></div>
+      <div class="fall"><span class="num">(03)</span><h3>Leadership</h3><p>5 years leading teams in the Brazilian Army, with clean audits under pressure.</p></div>
+    </div>
+    <div class="btns fall"><a class="btn p" href="#projects">See projects ↓</a><a class="btn" href="https://github.com/rizzoguilherme" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+  <div class="term fall">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <pre id="term"></pre>
+    <div class="cap">fig. 01 · ~/rizzo/whoami</div>
+  </div>
+</section>
+</div>
+
+<div class="marquee"><div id="mq"></div></div>
+
+<div class="wrap">
+<section id="path">
+  <div class="head"><div><span class="num fall">(01)</span><h2 class="fall">From the barracks<br><span class="r">to the code</span></h2></div>
+  <p class="fall">I learn the real problem first, inside the operation, and only then write the first line of code.</p></div>
+  <div class="tl">
+    <div class="fall"><b>2021</b><h3>Officer training</h3><p>CPOR, Ordnance course. Ranked 2nd in class.</p></div>
+    <div class="fall"><b>2022</b><h3>Procurement & data</h3><p>Head of procurement: 100+ public bids a year. First Python scraper and Power BI reports.</p></div>
+    <div class="fall"><b>2025</b><h3>Treasury & automation</h3><p>Treasurer of the unit. Built SIAFI Automation Hub with a human check on every payment.</p></div>
+    <div class="fall"><b>2026</b><h3>Engineering & AI</h3><p>B.Sc. Software Engineering. Building Chargar, hackathons and model benchmarks.</p></div>
+  </div>
+  <div class="stats">
+    <div class="fall"><b>30s</b><span>per invoice, from 5+ min</span></div>
+    <div class="fall"><b>100+</b><span>bids a year, 0 audit findings</span></div>
+    <div class="fall"><b>~40%</b><span>less time on bid processing</span></div>
+    <div class="fall"><b>5 yrs</b><span>in leadership roles</span></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="head"><div><span class="num fall">(02)</span><h2 class="fall">Selected<br><span class="r">projects</span></h2></div>
+  <p class="fall">Real problems first. Code second. A human check always.</p></div>
+
+  <article class="proj fall"><span class="num">(01)</span>
+    <div><h3>SIAFI Automation Hub</h3><div class="meta">Public-sector finance · 2025</div></div>
+    <div><p>Desktop app that reads a commitment note, finds the source document and fills the settlement screens in SIAFI Web, the federal financial system. It also checks and posts withheld taxes (EFD-Reinf, DCTFWeb, DARF). Each invoice went from 5+ minutes to about 30 seconds. It stops before the final entry, so the operator reviews and records.</p>
+    <div class="tags"><span>Java</span><span>JavaFX</span><span>Playwright</span><span>SQLite</span><span>Human-in-the-loop</span></div>
+    <div class="links"><a href="https://github.com/rizzoguilherme/siafi-automation-hub" target="_blank" rel="noopener">Code ↗</a></div></div>
+  </article>
+
+  <article class="proj fall"><span class="num">(02)</span>
+    <div><h3>Chargar</h3><div class="meta">Personal AI agent · 2026</div></div>
+    <div><p>An assistant that runs on my own PC with a local LLM, tool calling and cloud fallback through a model router. I built a benchmark (8 tasks, tool-call accuracy, 128K context) to compare gpt-oss, Gemma, Qwen3-Coder and Devstral, and chose by reliability, not speed. Safeguards live in code, not in the prompt. An ESP32 turns the PC on with two claps.</p>
+    <div class="tags"><span>Python</span><span>Local LLMs</span><span>Evals</span><span>Telegram</span><span>ESP32</span></div>
+    <div class="links"><a href="https://github.com/rizzoguilherme/chargar" target="_blank" rel="noopener">Code ↗</a><a href="https://rizzoguilherme.github.io/chargar-ia-site/" target="_blank" rel="noopener">Site ↗</a></div></div>
+  </article>
+
+  <article class="proj fall"><span class="num">(03)</span>
+    <div><h3>CPhix</h3><div class="meta">WoHackathon · 2026</div></div>
+    <div><p>Telegram and WhatsApp bot that splits group bills. Each friend pays their share into a Solana escrow on devnet, and the total is released when the last one pays. Built with a team, with AI-assisted development.</p>
+    <div class="tags"><span>TypeScript</span><span>Solana</span><span>Telegram</span><span>WhatsApp</span></div>
+    <div class="links"><a href="https://github.com/rizzoguilherme/cphix" target="_blank" rel="noopener">Code ↗</a></div></div>
+  </article>
+
+  <article class="proj fall"><span class="num">(04)</span>
+    <div><h3>NFL Sentiment Meter</h3><div class="meta">Hackathon · AWS</div></div>
+    <div><p>Measures how fans feel about their team using AWS language services, served through an API. Built with a team.</p>
+    <div class="tags"><span>Python</span><span>AWS</span><span>NLP</span></div>
+    <div class="links"><a href="https://github.com/rizzoguilherme/medidor_de_sentimento_nfl" target="_blank" rel="noopener">Code ↗</a></div></div>
+  </article>
+</section>
+
+<section id="stack">
+  <div class="head"><div><span class="num fall">(03)</span><h2 class="fall">Stack</h2></div><p class="fall">What I use at work and in my projects, no fluff.</p></div>
+  <div class="stack">
+    <div class="fall"><span class="label">Languages</span><ul><li>Python</li><li>Java</li><li>TypeScript</li><li>SQL</li></ul></div>
+    <div class="fall"><span class="label">Applied AI</span><ul><li>LLM tool calling</li><li>Model evaluation</li><li>Local LLMs</li><li>Agents</li></ul></div>
+    <div class="fall"><span class="label">Automation & data</span><ul><li>Playwright</li><li>Selenium</li><li>Power BI</li><li>SQLite</li></ul></div>
+    <div class="fall"><span class="label">Cloud & tools</span><ul><li>AWS</li><li>Google Cloud</li><li>Git / GitHub</li><li>Linux</li></ul></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="head"><div><span class="num fall">(04)</span><h2 class="fall">Experience</h2></div><p class="fall">Brazilian Army. Leading people and public money, and automating what slows them down.</p></div>
+  <div class="job fall"><div class="when">Sep 2025 — present</div><div><div class="org">Brazilian Army · Rio de Janeiro</div><h3>First Lieutenant, Treasurer</h3>
+    <ul><li>Run the unit's large-scale public funds: payments, settlements and tax withholding in SIAFI.</li><li>Built SIAFI Automation Hub: 5+ minutes to about 30 seconds per invoice, with a person approving every entry.</li></ul></div></div>
+  <div class="job fall"><div class="when">Mar 2022 — Aug 2025</div><div><div class="org">Brazilian Army</div><h3>Head of Procurement, Bidding & Contracts</h3>
+    <ul><li>Led 100+ public bids a year under federal legal review. The team passed audits with zero findings.</li><li>Automated part of bid processing with Python, about 40% faster.</li><li>Python + Selenium scraper for Comprasnet feeding real-time Power BI reports used by general officers.</li></ul></div></div>
+  <div class="job fall"><div class="when">2026 — 2030</div><div><div class="org">Estácio</div><h3>B.Sc. Software Engineering</h3><ul><li>In progress.</li></ul></div></div>
+</section>
+
+<section id="contact" class="contact" style="border:0">
+  <span class="num fall">(05)</span>
+  <h2 class="fall">Let's build<br><span class="r">something useful</span></h2>
+  <div class="rows">
+    <a class="fall" href="mailto:rizzoguilhermedds@gmail.com"><span>E-mail</span><span>rizzoguilhermedds@gmail.com</span><span>↗</span></a>
+    <a class="fall" href="https://www.linkedin.com/in/rizzoguilherme/?locale=en-US" target="_blank" rel="noopener"><span>LinkedIn</span><span>/in/rizzoguilherme</span><span>↗</span></a>
+    <a class="fall" href="https://github.com/rizzoguilherme" target="_blank" rel="noopener"><span>GitHub</span><span>@rizzoguilherme</span><span>↗</span></a>
+  </div>
+</section>
+</div>
+<footer><span>© 2026 Guilherme Rizzo</span><a href="Guilherme_Rizzo_Resume.pdf" target="_blank">Download CV ↗</a><span>Rio de Janeiro, RJ — Brazil</span></footer>
+
+<script>
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// chuva matrix
+const c=document.getElementById('matrix'),x=c.getContext('2d');let cols,drops;const G='アイウエオカキクケコサシスセソｱｲｳｴｵ0123456789RIZZO<>/{}#$';
+function size(){c.width=innerWidth;c.height=innerHeight;cols=Math.floor(c.width/18);drops=Array(cols).fill(0).map(()=>Math.random()*-80)}
+size();addEventListener('resize',size);
+function rain(){x.fillStyle='rgba(10,12,11,.09)';x.fillRect(0,0,c.width,c.height);x.font='16px Consolas,monospace';
+for(let i=0;i<cols;i++){x.fillStyle=Math.random()<.04?'#d9ffe8':'#3ddc84';x.fillText(G[Math.random()*G.length|0],i*18,drops[i]*18);if(drops[i]*18>c.height&&Math.random()>.975)drops[i]=0;drops[i]++}}
+if(!reduce)setInterval(rain,55);
+// nome picotando (glitch ASCII)
+const P='!<>-_\\/[]{}=+*^?#%&@01アカサ█▓▒░';
+function scramble(el,fin,delay){let f=0;const tot=fin.length*4+10;setTimeout(()=>{const t=setInterval(()=>{let s='';for(let i=0;i<fin.length;i++)s+=f>i*4+8?fin[i]:P[Math.random()*P.length|0];el.textContent=s;if(++f>tot){clearInterval(t);el.textContent=fin}},45)},delay)}
+const n1=document.getElementById('n1'),n2=document.getElementById('n2');
+if(!reduce){scramble(n1,'GUILHERME',300);scramble(n2,'RIZZO',800);
+setInterval(()=>{let k=0;const t=setInterval(()=>{n2.textContent='RIZZO'.split('').map(ch=>Math.random()<.45?P[Math.random()*P.length|0]:ch).join('');if(++k>7){clearInterval(t);n2.textContent='RIZZO'}},55)},4500);}
+// terminal digitando
+const lines=['$ whoami','guilherme rizzo · 1st lt · treasurer','','$ cat focus.txt','automation  ██████████ 100%','applied ai  ████████░░  80%','leadership  ██████████ 100%','','$ ./siafi-hub --invoice 0042','reading commitment note... ok','filling settlement...     ok','time: 00:00:30  (was 00:05:00)','> waiting for human review ✓','','$ _'];
+const term=document.getElementById('term');let li=0,ci=0;
+(function type(){if(li>=lines.length)return;const L=lines[li];term.textContent+=L[ci]||'';ci++;if(ci>L.length){term.textContent+='\n';li++;ci=0;setTimeout(type,220)}else setTimeout(type,reduce?0:28)})();
+// faixa da stack
+const st=['Python','Java','TypeScript','SQL','LLM tool calling','Model evals','Local LLMs','Playwright','Selenium','Power BI','AWS','Google Cloud','Git','Linux'];
+const one=st.map(s=>`<span>${s}</span><em>✦</em>`).join('');document.getElementById('mq').innerHTML=one+one;
+// cascata: blocos caem em sequência ao entrar na tela
+const pend=[...document.querySelectorAll('.fall')];let ticking=false;
+// cascata: o que entra na tela cai em sequência, de cima para baixo
+function order(){ticking=false;const vis=pend.filter(el=>el.getBoundingClientRect().top<innerHeight-40);
+vis.forEach((el,i)=>{el.style.transitionDelay=(i*0.12)+'s';el.classList.add('in');pend.splice(pend.indexOf(el),1);
+setTimeout(()=>el.style.transitionDelay='',900+i*120)});}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(order)}},{passive:true});
+addEventListener('resize',order);setTimeout(order,60);setTimeout(()=>pend.slice().forEach(el=>{if(el.getBoundingClientRect().bottom<0){el.classList.add('in')}}),1500);
+</script>
+</body>
+</html>
