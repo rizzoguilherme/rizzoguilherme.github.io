@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guilherme Rizzo — Canais &amp; Obras</title>
+  <meta name="description" content="Todos os canais do Guilherme Rizzo (@rizzogds) em um lugar só: Psique Por Dentro, NILO, Ecos de Mundos e contatos.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Guilherme Rizzo — Canais &amp; Obras">
+  <meta property="og:description" content="Meus canais de psicologia, séries de RPG e histórias animadas. Escolhe um e acompanha.">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="matrixCanvas" aria-hidden="true"></canvas>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="icon-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+    </symbol>
+    <symbol id="icon-tk" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+    </symbol>
+    <symbol id="icon-yt" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81zM9.6 15.6V8.4l6.27 3.6-6.27 3.6z"/>
+    </symbol>
+    <symbol id="icon-li" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+    </symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+    </symbol>
+    <symbol id="icon-gh" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+    </symbol>
+    <symbol id="icon-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"></circle>
+      <line x1="2" y1="12" x2="22" y2="12"></line>
+      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+    </symbol>
+  </svg>
+
+  <div class="frame">
+    <nav class="topbar" aria-label="Barra superior">
+      <span class="mono">RIZZO // RJ</span>
+      <span class="mono topbar-clock" id="brtClock">--:--:-- BRT</span>
+      <a class="mono topbar-link" href="https://www.instagram.com/rizzogds/" target="_blank" rel="noopener noreferrer">@rizzogds ↗</a>
+    </nav>
+
+    <header class="masthead" data-reveal>
+      <div class="masthead-left">
+        <h1 class="matrix-title" id="matrixTitle"><span class="m-line">OBRAS &amp;</span><span class="m-line">CANAIS.</span></h1>
+      </div>
+      <div class="masthead-right">
+        <p class="manifesto">
+          Reuni aqui todos os canais que eu produzo. Tem psicologia, série de RPG onde você vota no rumo da história e projetos novos saindo do forno.
+        </p>
+        <div class="quick-index" aria-label="Índice rápido">
+          <a href="#psique">01 PSIQUE</a>
+          <a href="#nilo">02 NILO</a>
+          <a href="#ecos">03 ECOS</a>
+          <a href="#fabulas">04 FÁBULAS</a>
+          <a href="#contato">05 CONTATO</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="grid" aria-label="Obras e canais">
+      <!-- 01. Psique -->
+      <article id="psique" class="cell cell--full" data-tilt data-reveal style="--d: 40ms">
+        <div class="spotlight" aria-hidden="true"></div>
+        <div class="cell-bar">
+          <span class="mono">01 / PSICOLOGIA</span>
+          <span class="mono tag-live">ATIVO · LONGOS + SHORTS</span>
+        </div>
+        <div class="cell-media cell-media--wide">
+          <img src="img/psique.jpg" alt="Psique Por Dentro" loading="eager">
+          <div class="scrim"></div>
+          <div class="media-copy">
+            <h2>Psique Por Dentro</h2>
+            <p>Vídeos animados sobre como a cabeça funciona na prática, do porquê a gente trava até hábitos que derrubam a rotina.</p>
+          </div>
+        </div>
+        <div class="cell-actions">
+          <a class="net-btn" data-magnetic href="https://www.youtube.com/@psiquepordentro" target="_blank" rel="noopener noreferrer">
+            <svg class="ico" aria-hidden="true"><use href="#icon-yt"/></svg>
+            <span>YouTube</span>
+            <span class="mono handle">@psiquepordentro</span>
+          </a>
+          <a class="net-btn" data-magnetic href="https://www.instagram.com/psiquepordentro/" target="_blank" rel="noopener noreferrer">
+            <svg class="ico" aria-hidden="true"><use href="#icon-ig"/></svg>
+            <span>Instagram</span>
+            <span class="mono handle">@psiquepordentro</span>
+          </a>
+          <a class="net-btn" data-magnetic href="https://www.tiktok.com/@psique.por.dentro" target="_blank" rel="noopener noreferrer">
+            <svg class="ico" aria-hidden="true"><use href="#icon-tk"/></svg>
+            <span>TikTok</span>
+            <span class="mono handle">@psique.por.dentro</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 02. NILO -->
+      <article id="nilo" class="cell" data-tilt data-reveal style="--d: 100ms">
+        <div class="spotlight" aria-hidden="true"></div>
+        <div class="cell-bar">
+          <span class="mono">02 / SÉRIE RPG</span>
+          <span class="mono">VOTO NOS COMENTÁRIOS</span>
+        </div>
+        <div class="cell-media">
+          <img src="img/nilo.jpg" alt="NILO: Saqueador de Tumbas" loading="eager">
+          <div class="scrim"></div>
+          <div class="media-copy">
+            <h2>NILO: Saqueador de Tumbas</h2>
+            <p>Aventura em tumbas e masmorras. No fim de cada episódio, quem comenta decide o próximo passo do Nilo.</p>
+          </div>
+        </div>
+        <div class="cell-actions cell-actions--3">
+          <a class="net-btn" data-magnetic href="https://www.instagram.com/tomblooter/" target="_blank" rel="noopener noreferrer">
+            <svg class="ico" aria-hidden="true"><use href="#icon-ig"/></svg>
+            <span>Instagram</span>
+          </a>
+          <a class="net-btn" data-magnetic href="https://www.tiktok.com/@tomblooter" target="_blank" rel="noopener noreferrer">
+            <svg class="ico" aria-hidden="true"><use href="#icon-tk"/></svg>
+            <span>TikTok</span>
+          </a>
+          <span class="net-btn net-btn--off" aria-disabled="true">
+            <svg class="ico" aria-hidden="true"><use href="#icon-yt"/></svg>
+            <span>Shorts</span>
+          </span>
+        </div>
+      </article>
+
+      <!-- 03. Ecos -->
+      <article id="ecos" class="cell" data-tilt data-reveal style="--d: 160ms">
+        <div class="spotlight" aria-hidden="true"></div>
+        <div class="cell-bar">
+          <span class="mono">03 / 1ª PESSOA</span>
+          <span class="mono">NOVA SÉRIE</span>
+        </div>
+        <div class="cell-media">
+          <img src="img/ecos.png" alt="Ecos de Mundos" loading="eager">
+          <div class="scrim"></div>
+          <div class="media-copy">
+            <h2>Ecos de Mundos</h2>
+            <p>Histórias em primeira pessoa em mundos com regras próprias. Cada escolha tem consequência.</p>
+          </div>
+        </div>
+        <div class="cell-actions cell-actions--3">
+          <a class="net-btn" data-magnetic href="https://www.instagram.com/ecos.de.mundos/" target="_blank" rel="noopener noreferrer">
+            <svg class="ico" aria-hidden="true"><use href="#icon-ig"/></svg>
+            <span>Instagram</span>
+          </a>
+          <a class="net-btn" data-magnetic href="https://www.tiktok.com/@ecos.de.mundos" target="_blank" rel="noopener noreferrer">
+            <svg class="ico" aria-hidden="true"><use href="#icon-tk"/></svg>
+            <span>TikTok</span>
+          </a>
+          <span class="net-btn net-btn--off" aria-disabled="true">
+            <svg class="ico" aria-hidden="true"><use href="#icon-yt"/></svg>
+            <span>Shorts</span>
+          </span>
+        </div>
+      </article>
+
+      <!-- 04. Fábulas + Bastidores -->
+      <article id="fabulas" class="cell cell--full cell--teaser" data-reveal style="--d: 210ms">
+        <div class="teaser-row">
+          <div>
+            <span class="mono accent">04 / EM PRODUÇÃO</span>
+            <h2>Fábulas Curtas e Bastidores</h2>
+            <p>Canal novo de histórias curtas animadas com virada no final, mais o material ensinando como eu produzo tudo isso do zero.</p>
+          </div>
+          <span class="mono badge-soon">ESTREIA EM BREVE</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Identidade & Contatos -->
+    <section id="contato" class="creator" data-reveal style="--d: 260ms" aria-label="Sobre Guilherme Rizzo e contatos">
+      <div class="creator-grid">
+        <div class="creator-photo-wrap">
+          <img src="img/guilherme.jpg" alt="Guilherme Rizzo">
+        </div>
+        <div class="creator-bio">
+          <span class="mono accent">QUEM FAZ</span>
+          <h2>Guilherme Rizzo</h2>
+          <p>
+            Sou do Rio de Janeiro, trabalho com engenharia de software e IA aplicada, e uso código para automatizar processos e dar vida a esses canais.
+          </p>
+          <div class="contact-grid">
+            <a class="contact-btn contact-btn--primary" data-magnetic href="https://www.instagram.com/rizzogds/" target="_blank" rel="noopener noreferrer">
+              <svg class="ico" aria-hidden="true"><use href="#icon-ig"/></svg>
+              <span>@rizzogds</span>
+            </a>
+            <a class="contact-btn" data-magnetic href="mailto:rizzoguilhermedds@gmail.com">
+              <svg class="ico" aria-hidden="true"><use href="#icon-mail"/></svg>
+              <span>rizzoguilhermedds@gmail.com</span>
+            </a>
+            <a class="contact-btn" data-magnetic href="https://www.linkedin.com/in/rizzoguilherme" target="_blank" rel="noopener noreferrer">
+              <svg class="ico" aria-hidden="true"><use href="#icon-li"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="contact-btn" data-magnetic href="https://x.com/DevMawss" target="_blank" rel="noopener noreferrer">
+              <svg class="ico" aria-hidden="true"><use href="#icon-x"/></svg>
+              <span>@DevMawss</span>
+            </a>
+            <a class="contact-btn" data-magnetic href="https://github.com/rizzoguilherme" target="_blank" rel="noopener noreferrer">
+              <svg class="ico" aria-hidden="true"><use href="#icon-gh"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a class="contact-btn" data-magnetic href="https://rizzoguilherme.github.io" target="_blank" rel="noopener noreferrer">
+              <svg class="ico" aria-hidden="true"><use href="#icon-web"/></svg>
+              <span>Portfólio</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <footer class="foot">
+        <button type="button" class="copy-btn mono" id="copyBtn">COPIAR LINK DA PÁGINA</button>
+        <span class="mono muted">GUILHERME RIZZO · RIO DE JANEIRO · 2026</span>
+      </footer>
+    </section>
+  </div>
+
+  <script src="motion.js"></script>
+</body>
+</html>
